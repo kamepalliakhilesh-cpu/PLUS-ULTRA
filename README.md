@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1512-number-of-good-pairs](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/1512-number-of-good-pairs) |
 | [1518-water-bottles](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/1518-water-bottles) |
 | [2485-find-the-pivot-integer](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/2485-find-the-pivot-integer) |
+| [2582-pass-the-pillow](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/2582-pass-the-pillow) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3894-traffic-signal-color](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/3894-traffic-signal-color) |
 ## String
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1389-create-target-array-in-the-given-order](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/1389-create-target-array-in-the-given-order) |
 | [1518-water-bottles](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/1518-water-bottles) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2582-pass-the-pillow](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/2582-pass-the-pillow) |
 | [3894-traffic-signal-color](https://github.com/kamepalliakhilesh-cpu/PLUS-ULTRA/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
